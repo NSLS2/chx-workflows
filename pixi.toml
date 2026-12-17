@@ -13,3 +13,7 @@ prefect-docker = "*"
 pandas = "*"
 pytest = "*"
 python-dotenv = ">=1.2.2,<2"
+
+[pypi-dependencies]
+tpx3awkward = "*"
+chxtools = {git = "https://github.com/nsls2/chxtools", branch="timepix_file_processing_tools"}
